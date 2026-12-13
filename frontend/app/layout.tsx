@@ -15,7 +15,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen overflow-x-hidden bg-[#F8F7F4] text-[#242424] antialiased">
+      <body className="min-h-screen overflow-x-clip bg-[#F8F7F4] text-[#242424] antialiased">
         <AuthProvider>{children}</AuthProvider>
       </body>
     </html>
