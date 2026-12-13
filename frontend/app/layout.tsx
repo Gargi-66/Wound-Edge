@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { AuthProvider } from "@/lib/auth-context";
 
 export const metadata: Metadata = {
-  title: "WoundTrack Edge — Clinical Wound-Image Assessment Prototype",
+  title: "WoundTrack Edge — Observe. Analyse. Monitor.",
   description:
-    "Research-prototype workflow for standardized wound-image capture, segmentation review, and longitudinal area tracking.",
+    "An AI-assisted medical research platform for longitudinal wound-image observation, segmentation, and healing-status classification.",
 };
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#F6F2E9] text-[#30241F] antialiased">
+      <body className="min-h-screen overflow-x-hidden bg-[#F8F7F4] text-[#242424] antialiased">
         <AuthProvider>{children}</AuthProvider>
       </body>
     </html>
