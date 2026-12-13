@@ -1,5 +1,5 @@
 import { AboutSection } from "@/components/landing/AboutSection";
-import { CinematicHospitalIntro } from "@/components/landing/CinematicHospitalIntro";
+import { DottedHospitalJourney } from "@/components/landing/DottedHospitalJourney";
 import { FeaturesSection } from "@/components/landing/FeaturesSection";
 import { LandingFooter } from "@/components/landing/LandingFooter";
 import { LandingNavbar } from "@/components/landing/LandingNavbar";
@@ -13,7 +13,7 @@ export default function LandingPage() {
     <div className="min-h-screen bg-[#F8F7F4] text-[#242424]">
       <LandingNavbar />
       <main>
-        <CinematicHospitalIntro />
+        <DottedHospitalJourney />
         <AboutSection />
         <WorkflowSection />
         <TechnologySection />
